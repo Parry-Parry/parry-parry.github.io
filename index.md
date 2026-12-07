@@ -2,9 +2,9 @@
 layout: default
 ---
 
-I am an Engineer at Bloomberg LP and a 4th year PhD Candidate at the [University of Glasgow](https://www.gla.ac.uk/) working within the IR group. I am supervised by [Dr Debasis Ganguly](https://gdebasis.github.io/) and [Dr Sean MacAvaney](https://macavaney.us/). My work is currently supported by the Bloomberg PhD [Data Science Fellowship](https://www.bloomberg.com/company/stories/introducing-the-seventh-cohort-of-bloomberg-data-science-ph-d-fellows-2024-2025). My research interests are primarily in Information Retrieval. Before my PhD I completed my honours degree in Computer Science at Glasgow.
+I am an Engineer at Bloomberg LP. I did my PhD in Information Retrieval in the IR group at the [University of Glasgow](https://www.gla.ac.uk/), supervised by [Dr Debasis Ganguly](https://gdebasis.github.io/) and [Dr Sean MacAvaney](https://macavaney.us/), and was supported by the Bloomberg PhD [Data Science Fellowship](https://www.bloomberg.com/company/stories/introducing-the-seventh-cohort-of-bloomberg-data-science-ph-d-fellows-2024-2025). Before that I completed my honours degree in Computer Science at Glasgow.
 
-My thesis is focused on the structure of ad-hoc ranking systems and how we can incorporate broader features in semantic interactions. A relatively up to date CV can be found [here]({{ '/assets/pdf/cv.pdf' | relative_url }}). Reach out on Twitter or by email if you want to chat about research or code. I'm generally interested in collaborations centred around modern IR evaluation and anything neural IR.
+My thesis focused on the structure of ad-hoc ranking systems and how we can incorporate broader features in semantic interactions. A relatively up to date CV can be found [here]({{ '/assets/pdf/cv.pdf' | relative_url }}). Reach out on Twitter or by email if you want to chat about research or code.
 
 <h2>Contact</h2>
 
