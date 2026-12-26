@@ -1,0 +1,62 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+{%- assign root = '/pinnacle/' | relative_url -%}
+{%- assign gr = root | append: 'gr/' %}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600">
+<title>{{ page.title }}</title>
+<meta name="description" content="Pinnacle Sparse Systems. Most of everything is nothing. We have the rest.">
+<link rel="icon" href="{{ gr }}find.gif">
+<style type="text/css">
+body { margin: 5px; background: #ffffff url({{ gr }}backgrnd.gif) repeat-y 0 0; }
+img { image-rendering: pixelated; border: 0; }
+td { font-family: Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.25; }
+.small { font-size: 10px; }
+.rail img { display: block; margin: 0 auto; }
+.head { display: block; margin: 0 0 14px; }
+h1, h2 { margin: 0; font-size: inherit; }
+</style>
+</head>
+<body bgcolor="#ffffff" text="#000000" link="#000066" vlink="#000066" alink="#ffcc33">
+<table width="570" cellpadding="0" cellspacing="0" border="0" role="presentation">
+<tr valign="top">
+<td width="132" class="rail">
+<a href="{{ root }}"><img src="{{ gr }}title.gif" width="132" height="44" alt="Pinnacle Sparse Systems"></a>
+<a href="{{ root }}"><picture><source srcset="{{ gr }}logo_still.gif" media="(prefers-reduced-motion: reduce)"><img src="{{ gr }}logo.gif" width="124" height="104" alt="A beam of light entering a prism and splitting into red, yellow and blue"></picture></a>
+<br>
+<img src="{{ gr }}nav_{{ page.section | default: 'try' }}.gif" usemap="#navbar" width="132" height="370" alt="Site navigation">
+<map name="navbar">
+<area shape="rect" coords="0,20,132,52" href="{{ root }}" alt="Welcome">
+<area shape="rect" coords="0,53,132,85" href="{{ root }}new/" alt="What's New">
+<area shape="rect" coords="0,86,132,118" href="{{ root }}only/" alt="Only at Pinnacle">
+<area shape="rect" coords="0,119,132,151" href="{{ root }}corp/" alt="About the Company">
+<area shape="rect" coords="0,152,132,184" href="{{ root }}search/" alt="Search Our Site">
+<area shape="rect" coords="0,185,132,217" href="{{ root }}contact/" alt="Contact Us">
+<area shape="rect" coords="0,226,132,362" href="{{ root }}try/" alt="Try Pinnacle Now! You already have.">
+</map>
+</td>
+<td width="24">&nbsp;</td>
+<td width="394">
+{%- if page.heading %}
+<h1><img class="head" src="{{ gr }}head_{{ page.heading }}.gif" width="394" height="19" alt="{{ page.heading_text }}"></h1>
+{%- endif %}
+{{ content }}
+<br><br>
+<center>
+<a href="{{ root }}">Welcome</a> &#183;
+<a href="{{ root }}new/">What's New</a> &#183;
+<a href="{{ root }}only/">Only at Pinnacle</a><br>
+<a href="{{ root }}corp/">About Pinnacle</a> &#183;
+<a href="{{ root }}search/">Search Our Site</a> &#183;
+<a href="{{ root }}contact/">Contact Us</a><br>
+<a href="{{ root }}try/">Try Pinnacle Now!</a>
+</center>
+<br>
+<hr noshade size="1">
+<p align="right" class="small"><a href="{{ root }}copyright/">Copyright</a> &#169; 1997 Pinnacle Sparse Systems. All rights retained.</p>
+</td>
+</tr>
+</table>
+</body>
+</html>
