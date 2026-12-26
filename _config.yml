@@ -41,6 +41,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - MIGRATION_NOTES.md
+  - MIGRATION_NOTES.md - bin
   - README.md
   - vendor
